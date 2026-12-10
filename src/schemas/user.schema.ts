@@ -39,18 +39,19 @@ UserSchema.methods.comparePassword = function (this: UserDocument, password: str
   throw err;
 };
 
-UserSchema.pre('save', function (next) {
+UserSchema.pre('save', async function () {
   const doc = this as UserDocument;
-  if (doc._password) {
-    const salt = genSaltSync();
-    if (!salt) {
-      throw new Error('no salt');
-    }
-    const digest = hashSync(doc._password, salt);
-    if (!digest) {
-      throw new Error('no digest');
-    }
-    doc.passwordDigest = digest;
+  if (!doc._password) {
+    return;
   }
-  next();
+
+  const salt = genSaltSync();
+  if (!salt) {
+    throw new Error('no salt');
+  }
+  const digest = hashSync(doc._password, salt);
+  if (!digest) {
+    throw new Error('no digest');
+  }
+  doc.passwordDigest = digest;
 });
