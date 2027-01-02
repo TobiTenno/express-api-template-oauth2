@@ -19,11 +19,11 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@nestjs/common": "^12.7.6",
+    "@nestjs/common": "^12.8.0",
     "@nestjs/config": "^12.1.2",
-    "@nestjs/core": "^12.7.6",
+    "@nestjs/core": "^12.8.0",
     "@nestjs/mongoose": "^12.0.3",
-    "@nestjs/platform-express": "^12.7.6",
+    "@nestjs/platform-express": "^12.8.0",
     "@nestjs/swagger": "^12.2.0",
     "@nestjs/throttler": "^6.8.0",
     "bcrypt": "^6.0.0",
@@ -42,8 +42,8 @@
   "devDependencies": {
     "@nestjs/cli": "^12.1.0",
     "@nestjs/schematics": "^12.1.0",
-    "@nestjs/testing": "^12.7.6",
-    "@stylistic/eslint-plugin": "^6.1.1",
+    "@nestjs/testing": "^12.8.0",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "@types/bcrypt": "^6.0.0",
     "@types/chai": "^5.2.2",
     "@types/express": "^5.0.3",
@@ -57,9 +57,9 @@
     "mocha": "^12.0.3",
     "mongodb-memory-server": "^12.1.0",
     "supertest": "^7.3.2",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "allowScripts": {
     "bcrypt": true
